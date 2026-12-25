@@ -79,6 +79,22 @@ h2 {
     color: #38bdf8; 
     margin-bottom: 0.75rem; 
 }
+.screenshots {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 1rem;
+    margin: 1rem 0;
+}
+
+.screenshots img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 16 / 10;
+    object-fit: cover;
+    object-position: top;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+}
 
 .card { 
     background: #1e293b; 
